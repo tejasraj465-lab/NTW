@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse all 41 tourism places in Nellore District — beaches, spiritual sites, waterfalls, museums, reservoirs, and more.">
+  <title>Tourism Places | Nellore District Tourism Portal</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Custom Styles -->
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="gov-navbar navbar navbar-expand-lg" id="main-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="https://ik.imagekit.io/tejasraju/aptdc-logo.png" alt="Nellore District Emblem" onerror="this.style.display='none'">
+        <div>
+          <div style="line-height:1.1">Nellore District</div>
+          <div style="font-size:0.7rem;font-weight:400;opacity:0.8">Tourism Portal</div>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="places.html">Places</a></li>
+          <li class="nav-item"><a class="nav-link" href="places.html?category=Beaches">Beaches</a></li>
+          <li class="nav-item"><a class="nav-link" href="places.html?category=Spiritual">Spiritual</a></li>
+          <li class="nav-item"><a class="nav-link" href="places.html?category=Waterfalls">Waterfalls</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact-section-places">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HEADER ========== -->
+  <section class="bg-gov-light" style="padding:2.5rem 0 1.5rem">
+    <div class="container">
+      <h1 style="font-size:1.75rem;margin-bottom:0.25rem">Tourism Places in Nellore District</h1>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0" style="font-size:0.85rem">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page" id="breadcrumb-current">All Places</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ========== SEARCH & FILTERS ========== -->
+  <section class="section-padding" id="places-listing-section">
+    <div class="container">
+      <!-- Search Bar -->
+      <div class="search-wrapper">
+        <div class="input-group">
+          <span class="input-group-text bg-white border-end-0" style="border:2px solid #dee2e6;border-right:none;border-radius:8px 0 0 8px">
+            <i class="bi bi-search text-muted"></i>
+          </span>
+          <input type="text" class="form-control border-start-0" id="search-input" 
+                 placeholder="Search places by name, mandal, or description..."
+                 style="border-left:none;border-radius:0 8px 8px 0"
+                 aria-label="Search tourism places">
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-bar" id="filter-bar">
+        <button class="filter-pill active" data-category="All">All</button>
+        <button class="filter-pill" data-category="Beaches"><i class="bi bi-water"></i> Beaches</button>
+        <button class="filter-pill" data-category="Spiritual"><i class="bi bi-building"></i> Spiritual</button>
+        <button class="filter-pill" data-category="Waterfalls"><i class="bi bi-droplet-fill"></i> Waterfalls</button>
+        <button class="filter-pill" data-category="Museums"><i class="bi bi-bank2"></i> Museums</button>
+        <button class="filter-pill" data-category="Reservoirs"><i class="bi bi-tsunami"></i> Reservoirs</button>
+        <button class="filter-pill" data-category="Others"><i class="bi bi-geo-alt-fill"></i> Others</button>
+      </div>
+
+      <!-- Results Count -->
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <p class="text-muted mb-0" id="results-count">Showing all places</p>
+        <div class="dropdown">
+          <button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button" id="sort-dropdown" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-sort-down"></i> Sort
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="sort-dropdown">
+            <li><a class="dropdown-item sort-option active" href="#" data-sort="name-asc">Name (A-Z)</a></li>
+            <li><a class="dropdown-item sort-option" href="#" data-sort="name-desc">Name (Z-A)</a></li>
+            <li><a class="dropdown-item sort-option" href="#" data-sort="category">Category</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Places Grid -->
+      <div class="row g-4" id="places-grid">
+        <!-- Rendered by places.js -->
+      </div>
+
+      <!-- No Results Message -->
+      <div class="no-results d-none" id="no-results">
+        <i class="bi bi-search"></i>
+        <h4>No places found</h4>
+        <p>Try adjusting your search or filter criteria</p>
+        <button class="btn btn-gov-primary" id="reset-filters-btn">Reset Filters</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="gov-footer" id="contact-section-places">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-logo">
+            <img src="https://ik.imagekit.io/tejasraju/aptdc-logo.png" alt="Nellore District Emblem" onerror="this.style.display='none'">
+            <div>
+              <strong style="color:#fff">Nellore District</strong><br>
+              <small>Tourism Portal</small>
+            </div>
+          </div>
+          <p>Official tourism portal of Sri Potti Sriramulu Nellore District, Government of Andhra Pradesh.</p>
+          <p><i class="bi bi-geo-alt"></i> District Collectorate, Grand Trunk Road, Nellore - 524001</p>
+          <p><i class="bi bi-telephone"></i> +91-861-2345678</p>
+          <p><i class="bi bi-envelope"></i> tourism-nellore@ap.gov.in</p>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <a href="index.html">Home</a>
+          <a href="places.html">All Places</a>
+          <a href="places.html?category=Beaches">Beaches</a>
+          <a href="places.html?category=Spiritual">Spiritual</a>
+          <a href="places.html?category=Waterfalls">Waterfalls</a>
+          <a href="places.html?category=Reservoirs">Reservoirs</a>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Government Links</h5>
+          <a href="https://www.ap.gov.in" target="_blank" rel="noopener">AP State Portal</a>
+          <a href="https://nellore.ap.gov.in" target="_blank" rel="noopener">District Administration</a>
+          <a href="https://www.india.gov.in" target="_blank" rel="noopener">National Portal of India</a>
+          <a href="https://www.incredibleindia.org" target="_blank" rel="noopener">Incredible India</a>
+          <a href="https://aptourism.gov.in" target="_blank" rel="noopener">AP Tourism</a>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Visitor Information</h5>
+          <p><i class="bi bi-clock"></i> Best Time to Visit:<br><strong style="color:#fff">October – March</strong></p>
+          <p><i class="bi bi-train-front"></i> Nearest Railway: Nellore Junction</p>
+          <p><i class="bi bi-airplane"></i> Nearest Airport: Tirupati (130 km)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-1">© 2026 District Administration, Nellore. All Rights Reserved.</p>
+        <p class="mb-0">Content owned & maintained by District Tourism Office, Nellore | Designed & Developed under NIC Guidelines</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Data & Logic -->
+  <script src="data.js"></script>
+  <script src="places.js"></script>
+
+</body>
+</html>
