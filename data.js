@@ -58,14 +58,14 @@ const TOURISM_PLACES = [
   {
     id: 4,
     name: "Tummalapenta Beach",
-    mandal: "Vakadu",
+    mandal: "Kavali",
     category: "Beaches",
     image: "https://ik.imagekit.io/tejasraju/Tummalapenta%20Beach.jpg",
     description: "Tummalapenta Beach is a scenic coastal destination run under O&M, featuring a long, unspoiled shoreline with golden sands and calm waves. Located along the southern coast of Nellore district, the beach offers breathtaking views of the horizon and is known for its peaceful atmosphere. The location is ideal for photography enthusiasts and those looking for a quiet seaside retreat. Plans for further tourism development are underway.",
     shortDescription: "Unspoiled shoreline run under O&M with golden sands, calm waves, and scenic horizon views.",
     bestTime: "October – February",
     tourismType: "Beach & Nature",
-    location: "Vakadu Mandal",
+    location: "Nellore District, Andhra Pradesh",
     highlights: ["Unspoiled Shoreline", "Calm Waves", "Photography", "Peaceful Retreat"],
     remarks: "Run under O&M",
     mapEmbed :"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3489.1157491198674!2d80.07603447457828!3d14.903717669584728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4b7f4981f9f8e1%3A0x3cfaf7d6a25d01ae!2sThummalapenta%20Beach!5e1!3m2!1sen!2sin!4v1774678346569!5m2!1sen!2sin",
@@ -84,7 +84,7 @@ const TOURISM_PLACES = [
     location: "Nellore District, Andhra Pradesh",
     highlights: ["Casuarina Groves", "Fishing Hamlets", "Rustic Experience", "Day Trip"],
     mapEmbed :"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1552.6614566939159!2d80.08665154232908!3d14.783228074080448!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4c80405418a357%3A0x8833891cd2b4960e!2sJuvvaladinne%20-%20Isakapalle%20Rd%2C%20Andhra%20Pradesh!5e1!3m2!1sen!2sin!4v1774677755154!5m2!1sen!2sin",
-    wikiLink: "https://spvstemple.blogspot.com/"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Juvvaladinne&title=Special:Search&fulltext=1"
   },
   {
     id: 6,
@@ -176,7 +176,7 @@ const TOURISM_PLACES = [
     highlights: ["Narasimha Swamy Temple", "Natural Waterfall", "Nallamala Hills", "Forest Trekking"],
     featured: true,
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6996.227119095254!2d79.4033715886492!3d14.338055496076105!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4ccb65473a8f01%3A0xbaff1cdb8010f901!2sPenchalakona%2C%20Gonupalli%2C%20Andhra%20Pradesh%20524414!5e1!3m2!1sen!2sin!4v1774679244783!5m2!1sen!2sin",
-    wikiLink: "https://en.wikipedia.org/wiki/Penchalakona"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Penchalakona&title=Special:Search&fulltext=1"
   },
   {
     id: 13,
@@ -192,7 +192,7 @@ const TOURISM_PLACES = [
     highlights: ["Dravidian Architecture", "Navaratri Festival", "Shakti Peetha", "Ancient Carvings"],
     featured: true,
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3495.903329169671!2d79.88787377457083!3d14.479008280043118!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4c92f16da88049%3A0x3ca5ff056bc7a8a6!2sSri%20Mallikarjuna%20Swamy%20Kamakshi%20Tayee%20Devasthanam!5e1!3m2!1sen!2sin!4v1774679340036!5m2!1sen!2sin",
-    wikiLink: "https://gotirupati.com/jonnavada-kamakshi-temple/"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Jonnawada%20Kamakshi%20Temple&title=Special:Search&fulltext=1"
   },
   {
     id: 14,
@@ -208,7 +208,7 @@ const TOURISM_PLACES = [
     highlights: ["Dravidian Architecture", "Brahmotsavam", "Penna River Bank", "Ancient Inscriptions"],
     featured: true,
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111868.82734893535!2d79.80804632650387!3d14.479165334354917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4c8cc06fb60447%3A0xd72f457d10dcb852!2sSri%20Thalpagiri%20Ranganatha%20Swamy%20Temple!5e1!3m2!1sen!2sin!4v1774679423043!5m2!1sen!2sin",
-    wikiLink: "https://en.wikipedia.org/wiki/Sri_Talpagiri_Ranganadha_Swamy_Temple,_Nellore"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Sri%20Ranganayakula%20Swamy%20Temple&title=Special:Search&fulltext=1"
   },
   {
     id: 15,
@@ -223,7 +223,7 @@ const TOURISM_PLACES = [
     location: "Bitragunta Mandal",
     highlights: ["Hilltop Temple", "Panoramic Views", "Annual Jatara", "Rocky Terrain"],
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3490.7856359746315!2d79.97393657457647!3d14.800335772156437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4c826feb06f967%3A0x27ac7498506e9749!2sSri%20Prasanna%20Venkateswara%20Swami%20Temple!5e1!3m2!1sen!2sin!4v1774679492369!5m2!1sen!2sin",
-    wikiLink: "https://spvstemple.blogspot.com/"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Bogole%20%28Konda%20Bitragunta%29&title=Special:Search&fulltext=1"
   },
   {
     id: 16,
@@ -238,7 +238,7 @@ const TOURISM_PLACES = [
     location: "Near Nellore City",
     highlights: ["Hilltop Temple", "Valley Views", "Vedic Heritage", "Sunset Aarti"],
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d894204.6240263801!2d79.13136097670134!3d14.662973420775938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4c92deb3d17b7f%3A0xb959fce5cd80ff3c!2sVedagiri%20Laxmi%20Narasimha%20Swami%20Temple!5e1!3m2!1sen!2sin!4v1774679565349!5m2!1sen!2sin",
-    wikiLink: "https://en.wikipedia.org/wiki/Narasimha_Konda"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Narasimha%20Konda&title=Special:Search&fulltext=1"
   },
   {
     id: 17,
@@ -253,7 +253,7 @@ const TOURISM_PLACES = [
     location: "Nellore Rural",
     highlights: ["Communal Harmony", "Annual Urus Festival", "Qawwali Music", "Multi-faith Devotees"],
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3498.1595244206696!2d79.84993597456841!3d14.335109783522554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4cee97fb1a56ad%3A0xac50be4ef3c02f3!2sKasmuru%20Dargah!5e1!3m2!1sen!2sin!4v1774679619944!5m2!1sen!2sin",
-    wikiLink: "https://te.wikipedia.org/wiki/%E0%B0%95%E0%B0%B8%E0%B1%81%E0%B0%AE%E0%B1%82%E0%B0%B0%E0%B1%81_%E0%B0%A6%E0%B0%B0%E0%B1%8D%E0%B0%97%E0%B0%BE"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Kasumuru%20Dargah&title=Special:Search&fulltext=1"
   },
   {
     id: 18,
@@ -268,7 +268,7 @@ const TOURISM_PLACES = [
     location: "A.S. Peta",
     highlights: ["Traditional Architecture", "Stone Carvings", "Religious Festivals", "Cultural Heritage"],
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3492.532687004422!2d79.67333707430342!3d14.691415524543833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4ca3fbb6e947fb%3A0xc89bb74786b26879!2sDargah%20Hazrat%20Siddiq%20Baba%20(AnumaSamudram%20Peta)!5e1!3m2!1sen!2sin!4v1774679689426!5m2!1sen!2sin",
-    wikiLink: "https://en.wikipedia.org/wiki/Dargah"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=A.S.%20Peta&title=Special:Search&fulltext=1"
   },
 {
     id: 19,
@@ -284,7 +284,7 @@ const TOURISM_PLACES = [
     highlights: ["Rottela Panduga", "16th Century Shrine", "Communal Harmony", "Bread Festival"],
     featured: true,
     mapEmbed :"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14001.169072094395!2d79.94628043133137!3d14.434666221979876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4cf2d622eacabf%3A0x291e1351b0b8eefa!2sBara%20Shaheed%20Darga%2C%20Ambedkar%20Nagar%2C%20Nellore%2C%20Andhra%20Pradesh!5e1!3m2!1sen!2sin!4v1774679765237!5m2!1sen!2sin",
-    wikiLink: "https://en.wikipedia.org/wiki/Bara_Shaheed_Dargah",
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Bara%20Shaheed%20Darga%20%E2%80%94%20Rottela%20Panduga&title=Special:Search&fulltext=1",
     nearbyStay: {
       name: "Haritha Hotel",
       description: "The state-run Haritha Hotel in Nellore is conveniently located just 2 kilometers from the Bara Shaheed Dargah.",
@@ -305,7 +305,7 @@ const TOURISM_PLACES = [
     location: "Nellore Rural",
     highlights: ["Shiva Temple", "Coastal Setting", "Maha Shivaratri", "Traditional Architecture"],
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55945.589599671184!2d79.91539110403247!3d14.434766348122938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4c8cd4746a3f6f%3A0xa04ad726959c21c8!2sSri%20Mulastaneswara%20Swamy%20Vari%20Devasthanam!5e1!3m2!1sen!2sin!4v1774679828055!5m2!1sen!2sin",
-    wikiLink: "https://en.wikipedia.org/wiki/Sri_Moolastaneswara_Swamy_Temple,_Mulapeta"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Mulapeta%20Sivalayam&title=Special:Search&fulltext=1"
   },
   {
     id: 21,
@@ -313,14 +313,14 @@ const TOURISM_PLACES = [
     mandal: "Duttalur",
     category: "Spiritual",
     image: "https://ik.imagekit.io/tejasraju/Narrawada%20Temple.JPG",
-    description: "Sri Vengamamba Perantalu is a pilgrim destination known for its ancient temple complex set in a peaceful rural environment. The temples here are historically significant and feature carvings and inscriptions from medieval dynasties. The village setting provides a calm and contemplative atmosphere for visitors seeking spiritual rejuvenation away from urban noise.",
+    description: "Narrawada is a pilgrim destination known for its ancient temple complex set in a peaceful rural environment. The temples here are historically significant and feature carvings and inscriptions from medieval dynasties. The village setting provides a calm and contemplative atmosphere for visitors seeking spiritual rejuvenation away from urban noise.",
     shortDescription: "Ancient temple complex in a peaceful rural setting with medieval carvings and inscriptions.",
     bestTime: "Year-round",
     tourismType: "Religious & Heritage",
     location: "Nellore Rural",
     highlights: ["Ancient Temple", "Medieval Carvings", "Rural Serenity", "Historical Inscriptions"],
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6978.342669835315!2d79.42707913961861!3d14.900287660604361!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4b5399736aa3d5%3A0x3fe9bd133784f05!2sNarrawada%20Sri%20Vengamamba%20Talli%20Temple!5e1!3m2!1sen!2sin!4v1774679880629!5m2!1sen!2sin",
-    wikiLink: "https://templesinindiainfo.com/about-narrawada-sri-vengamamba-perantalu-temple-timings-address/#google_vignette"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Narrawada%20Temple&title=Special:Search&fulltext=1"
   },
   {
     id: 22,
@@ -335,7 +335,7 @@ const TOURISM_PLACES = [
     location: "Nellore City",
     highlights: ["Marble Architecture", "Jain Heritage", "Meditation", "Religious Diversity"],
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111929.41919543123!2d79.77625049726564!3d14.358496100000016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4cf204ddc51d33%3A0x6333f6a59d14d627!2sKakatur%20Tirth%20Jain%20Temple!5e1!3m2!1sen!2sin!4v1774679933553!5m2!1sen!2sin",
-    wikiLink: "https://jainsite.com/jain-tirth/kakutur-teerth/"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Jain%20Temple&title=Special:Search&fulltext=1"
   },
   {
     id: 23,
@@ -350,7 +350,7 @@ const TOURISM_PLACES = [
     location: "Udayagiri",
     highlights: ["Vijayanagara Architecture", "Fort Complex", "Sculpted Pillars", "Heritage Site"],
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3489.625225930317!2d79.30227457457774!3d14.872250670369207!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb4abf6571c1aaf%3A0xee4aa51bc5c6d4ee!2sSri%20Krishna%20Temple!5e1!3m2!1sen!2sin!4v1774679982309!5m2!1sen!2sin",
-    wikiLink: "https://lightuptemples.com/en/udayagiri-sri-krishna-temple-andhra-pradesh/"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Udayagiri%20Krishna%20Temple&title=Special:Search&fulltext=1"
   },
   {
     id: 24,
@@ -365,7 +365,7 @@ const TOURISM_PLACES = [
     location: "Nellore City",
     highlights: ["Shakti Worship", "Navaratri Festival", "Ornate Architecture", "Daily Pujas"],
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1794934.0061918707!2d77.54891760566856!3d13.84154245739367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4cf2dfd19be741%3A0x8adf60fec5226bae!2sSri%20Raja%20Rajeswari%20Ammavari%20Devasthanam!5e1!3m2!1sen!2sin!4v1774680047855!5m2!1sen!2sin",
-    wikiLink: "https://ourtemples.info/temple/sri-raja-rajeshwari-temple-dargamitta-nellore-andhra-pradesh-524004/"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Rajarajeswari%20Temple&title=Special:Search&fulltext=1"
   },
   {
     id: 25,
@@ -380,7 +380,7 @@ const TOURISM_PLACES = [
     location: "Udayagiri Mandal",
     highlights: ["Shiva Temple", "Mythological Significance", "Rocky Terrain", "Maha Shivaratri"],
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3489.2532481359654!2d79.16148197457814!3d14.89523166979648!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb4a5b722abe6fd%3A0x54af1bd8ea4ecdea!2sGhatika%20Siddheswaram!5e1!3m2!1sen!2sin!4v1774680135204!5m2!1sen!2sin",
-    wikiLink: "https://te.wikipedia.org/wiki/%E0%B0%98%E0%B0%9F%E0%B0%BF%E0%B0%95_%E0%B0%B8%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%A7%E0%B1%87%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%B0%E0%B0%82"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Gatika%20Siddeswaram&title=Special:Search&fulltext=1"
   },
   {
     id: 26,
@@ -578,7 +578,7 @@ const TOURISM_PLACES = [
     location: "Nellore City",
     highlights: ["Freedom Movement History", "Gandhian Values", "Museum", "Historical Photographs"],
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3495.5085449426815!2d80.04979177457128!3d14.50404367943442!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4c8bad416da82d%3A0xe7f4fa22a89e3027!2sPinakini%20Satyagraha%20Ashram!5e1!3m2!1sen!2sin!4v1774680999984!5m2!1sen!2sin",
-    wikiLink: "https://en.wikipedia.org/wiki/Pinakini_Satygraha_Ashramam"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Gandhi%20Ashram&title=Special:Search&fulltext=1"
   },
   {
     id: 39,
@@ -593,7 +593,7 @@ const TOURISM_PLACES = [
     location: "Nellore City",
     highlights: ["Historic Lake", "Walking Tracks", "Birdlife", "Evening Recreation"],
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5846.101568188822!2d79.95652163665707!3d14.441864833002267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4cf2d5160c5911%3A0x5c7b62a3d65fa98!2sSwarnala%20Cheruvu!5e1!3m2!1sen!2sin!4v1774681047793!5m2!1sen!2sin",
-    wikiLink: "https://wikibin.org/articles/swarnala-cheruvu-nellore.html"
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Swarnala%20Cheruvu&title=Special:Search&fulltext=1"
   },
   {
     id: 40,
@@ -630,12 +630,12 @@ const TOURISM_PLACES = [
     name: "Kandaleru Dam",
     mandal: "A. Sagaram",
     category: "Reservoirs",
-    image: "https://ik.imagekit.io/tejasraju/Kandaleru%20Dam.jpg",
+    image: "https://ik.imagekit.io/tejasraju/Kandaleru%20Dam.jpg?updatedAt=1782571058643",
     description: "Kandaleru Dam is one of the largest and most picturesque dams in Andhra Pradesh, built across the Penna River amidst the Nallamala Hills in A. Sagaram mandal. The dam site is surrounded by lush forests, rocky terrain, and tribal settlements. The scenic drive to Kandaleru through the Nallamala forest range is an experience in itself, with chances of spotting wildlife. The ancient Kandaleru temple near the dam adds a spiritual dimension to the visit. The dam serves as a critical water source for the district's agriculture.",
-    shortDescription: "Massive dam across the Penna River in Nallamala Hills with scenic forest drives.",
+    shortDescription: "Massive dam across the Penna River in Nallamala Hills with scenic forest drives and ancient temple.",
     bestTime: "August – January",
     tourismType: "Nature & Engineering",
-    location: ".",
+    location: "A. Sagaram Mandal",
     highlights: ["Nallamala Hills", "Penna River", "Forest Drive", "Ancient Temple"],
     featured: true,
     mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111873.30992017766!2d79.1208752265368!3d14.470271988978128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb348845ebac9bb%3A0xe7994a21b1ac52e1!2sKandaleru%20Reservoir!5e1!3m2!1sen!2sin!4v1774680479018!5m2!1sen!2sin",
@@ -652,10 +652,10 @@ const TOURISM_PLACES = [
     bestTime: "August – January",
     tourismType: "Pilgrim & Nature",
     location: "Nellore Rural",
-    highlights: ["Sri Irukalala Parameswari Ammavari Temple", "Necklace Road", "Ancient Architecture", "Peaceful Surroundings"],
+    highlights: ["Narasimha Swamy Temple", "Natural Waterfall", "Nallamala Hills", "Forest Trekking"],
     featured: true,
-    mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3511.5013996711164!2d79.96373247465195!3d14.446879786021425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4c8cd5a14586d9%3A0x5c66bfece7ae119c!2sSri%20Irukalala%20Parameswari%20Ammavari%20Devasthanam!5e1!3m2!1sen!2sin!4v1782569671625!5m2!1sen!2sin",//www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6996.227119095254!2d79.4033715886492!3d14.338055496076105!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4ccb65473a8f01%3A0xbaff1cdb8010f901!2sPenchalakona%2C%20Gonupalli%2C%20Andhra%20Pradesh%20524414!5e1!3m2!1sen!2sin!4v1774679244783!5m2!1sen!2sin",
-    wikiLink: "https://en.everybodywiki.com/Sri_Irukalala_Parameswari_Ammavari_Temple"
+    mapEmbed : "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6996.227119095254!2d79.4033715886492!3d14.338055496076105!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4ccb65473a8f01%3A0xbaff1cdb8010f901!2sPenchalakona%2C%20Gonupalli%2C%20Andhra%20Pradesh%20524414!5e1!3m2!1sen!2sin!4v1774679244783!5m2!1sen!2sin",
+    wikiLink: "https://en.wikipedia.org/w/index.php?search=Penchalakona&title=Special:Search&fulltext=1"
   },
     {
     id: 44,
