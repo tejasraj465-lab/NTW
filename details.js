@@ -74,11 +74,6 @@ function renderPlaceDetail(place) {
 
     <div class="detail-description">
       <p>${place.description}</p>
-      ${place.wikiLink ? `
-        <a href="${place.wikiLink}" target="_blank" rel="noopener noreferrer" class="read-more-link">
-          Read More <i class="bi bi-box-arrow-up-right"></i>
-        </a>
-      ` : ''}
     </div>
 
     ${highlightsHTML ? `
